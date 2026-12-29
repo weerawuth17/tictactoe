@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5e6d4">
+  <title>Tic Tac Toe: Player vs Computer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-container">
+    <header class="game-header">
+      <p class="eyebrow">A cozy little challenge</p>
+      <h1>Tic Tac Toe</h1>
+      <p class="subtitle">Player <span aria-hidden="true">♡</span> vs Computer</p>
+    </header>
+
+    <section class="game-panel" aria-label="เกม Tic Tac Toe">
+      <div class="settings">
+        <div class="setting-group">
+          <label for="player-mark">เลือกตัวหมากของคุณ</label>
+          <select id="player-mark">
+            <option value="X">X</option>
+            <option value="O">O</option>
+          </select>
+        </div>
+
+        <div class="setting-group">
+          <label for="difficulty">ระดับความยาก</label>
+          <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="normal" selected>Normal</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="game-info" aria-live="polite">
+        <p id="difficulty-label">Difficulty: Normal</p>
+        <p id="turn-message">Your turn</p>
+        <p id="thinking-message" hidden>Computer is thinking...</p>
+      </div>
+
+      <div
+        id="game-board"
+        class="game-board"
+        role="grid"
+        aria-label="กระดาน Tic Tac Toe 3 คูณ 3"
+      >
+        <button class="cell" type="button" data-index="0" role="gridcell" aria-label="ช่องที่ 1"></button>
+        <button class="cell" type="button" data-index="1" role="gridcell" aria-label="ช่องที่ 2"></button>
+        <button class="cell" type="button" data-index="2" role="gridcell" aria-label="ช่องที่ 3"></button>
+        <button class="cell" type="button" data-index="3" role="gridcell" aria-label="ช่องที่ 4"></button>
+        <button class="cell" type="button" data-index="4" role="gridcell" aria-label="ช่องที่ 5"></button>
+        <button class="cell" type="button" data-index="5" role="gridcell" aria-label="ช่องที่ 6"></button>
+        <button class="cell" type="button" data-index="6" role="gridcell" aria-label="ช่องที่ 7"></button>
+        <button class="cell" type="button" data-index="7" role="gridcell" aria-label="ช่องที่ 8"></button>
+        <button class="cell" type="button" data-index="8" role="gridcell" aria-label="ช่องที่ 9"></button>
+      </div>
+
+      <p id="result-message" class="result-message" aria-live="assertive"></p>
+
+      <section class="scoreboard" aria-label="คะแนนสะสม">
+        <div class="score-card">
+          <span class="score-label">Player</span>
+          <strong id="player-score">0</strong>
+        </div>
+        <div class="score-card">
+          <span class="score-label">Draw</span>
+          <strong id="draw-score">0</strong>
+        </div>
+        <div class="score-card">
+          <span class="score-label">Computer</span>
+          <strong id="computer-score">0</strong>
+        </div>
+      </section>
+
+      <div class="button-group">
+        <button id="play-again-button" class="action-button primary-button" type="button">
+          เล่นอีกครั้ง
+        </button>
+        <button id="change-difficulty-button" class="action-button" type="button">
+          เปลี่ยนระดับความยาก
+        </button>
+        <button id="clear-score-button" class="action-button secondary-button" type="button">
+          ล้างคะแนน
+        </button>
+      </div>
+    </section>
+
+    <footer class="game-footer">
+      <p>พร้อมแล้วหรือยัง? มาเล่นกันเลย <span aria-hidden="true">☁️</span></p>
+    </footer>
+  </main>
+</body>
+</html>
